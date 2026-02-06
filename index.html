@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Badauê</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+<div class="screen">
+
+    <!-- HOME -->
+    <section id="home" class="page active hero-home">
+        <img src="images/logo.png" class="logo">
+        <div class="scroll-indicator">⌄</div>
+
+        <div class="content">
+            <button class="btn" data-target="contatos">Contatos</button>
+            <button class="btn" data-target="delivery">Delivery</button>
+           <button class="btn" data-target="cardapios">Cardápios</button>
+
+
+        </div>
+    </section>
+
+    <!-- CONTATOS -->
+    <section id="contatos" class="page hero-contatos">
+        <img src="images/logo.png" class="logo">
+        <div class="content">
+            <h1>Contatos</h1>
+
+            <button class="btn whatsapp" data-number="5511917249811">WhatsApp Jardins</button>
+            <button class="btn whatsapp" data-number="1238657289">WhatsApp Maresias</button>
+            <button class="btn whatsapp" data-number="12997403954">WhatsApp Juquehy</button>
+
+            <button class="btn back" data-target="home">Voltar</button>
+        </div>
+    </section>
+
+    <!-- DELIVERY -->
+    <section id="delivery" class="page hero-delivery">
+        <img src="images/logo.png" class="logo">
+        <div class="content">
+            <h1>Delivery</h1>
+
+            <button class="btn" data-target="badapoke">Badapoke Jardins</button>
+            <button class="btn link" data-url="https://www.ifood.com.br">Jardins</button>
+            <button class="btn link" data-url="https://www.ifood.com.br">Maresias</button>
+            <button class="btn link" data-url="https://www.ifood.com.br">Juquehy</button>
+
+            <button class="btn back" data-target="home">Voltar</button>
+        </div>
+    </section>
+
+    <!-- CARDÁPIOS -->
+<section id="cardapios" class="page hero-cardapios">
+    <img src="images/logo.png" class="logo">
+
+    <div class="content">
+        <button class="btn pdf" data-pdf="pdf/jardins.pdf">Cardápio Jardins</button>
+        <button class="btn pdf" data-pdf="pdf/maresias.pdf">Cardápio Maresias</button>
+        <button class="btn pdf" data-pdf="pdf/juquehy.pdf">Cardápio Juquehy</button>
+        <button class="btn pdf" data-pdf="pdf/marao.pdf">Cardápio Maraô</button>
+        <button class="btn pdf" data-pdf="pdf/boteco.pdf">Cardápio Boteco</button>
+
+        <button class="btn back" data-target="home">Voltar</button>
+    </div>
+</section>
+
+
+    <!-- BADAPOKE -->
+    <section id="badapoke" class="page hero-badapoke">
+        <img src="images/logo.png" class="logo">
+        <div class="content">
+            <h1>Badapoke</h1>
+
+            <button class="btn link" data-url="https://www.ifood.com.br">iFood Jardins</button>
+            <button class="btn link" data-url="https://99app.com/99food/">99Food Jardins</button>
+
+            <button class="btn back" data-target="delivery">Voltar</button>
+        </div>
+    </section>
+
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>
